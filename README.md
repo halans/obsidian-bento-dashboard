@@ -105,4 +105,5 @@ The Topics and Key Concepts sections in the nav row are static — edit them dir
 | Inline `` `$= ...` `` renders as raw text | Enable **Inline JavaScript Queries** in Dataview settings |
 | Cards render as plain callouts | Confirm the CSS snippet is enabled in Settings → Appearance |
 | Word clouds don't navigate on click | Expected in source/edit mode; open the note in Reading view |
+| Word clouds don't show as a word cloud | Based on source count, multiple sources for a single concept/topic affects the visualization |
 | Properties panel still visible | Confirm `cssclasses: [dashboard]` is in the note's frontmatter |
