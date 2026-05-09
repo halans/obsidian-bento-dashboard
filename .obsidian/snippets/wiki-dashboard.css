@@ -1,0 +1,258 @@
+/* AI Wiki - Bento Dashboard Theme */
+
+/* Hide inline filename title and frontmatter Properties panel on dashboard pages */
+.markdown-preview-view.dashboard .inline-title,
+.markdown-source-view.dashboard .inline-title { display: none !important; }
+.markdown-preview-view.dashboard .metadata-container,
+.markdown-preview-view.dashboard .metadata-properties,
+.markdown-source-view.dashboard .metadata-container,
+.markdown-source-view.dashboard .metadata-properties { display: none !important; }
+
+
+/* Stats row wrapper - turns into a 5-column grid */
+
+.callout[data-callout="stats"] {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 12px 0 20px !important;
+}
+
+.callout[data-callout="stats"] > .callout-title { display: none !important; }
+
+.callout[data-callout="stats"] > .callout-content {
+  display: grid !important;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  padding: 0 !important;
+}
+
+.callout[data-callout="stats"] > .callout-content > p { display: none; }
+.callout[data-callout="stats"] > .callout-content > .callout { margin: 0 !important; }
+
+/* Nav row wrapper - turns into a 2-column grid */
+
+.callout[data-callout="navrow"] {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 12px 0 20px !important;
+}
+
+.callout[data-callout="navrow"] > .callout-title { display: none !important; }
+
+.callout[data-callout="navrow"] > .callout-content {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 0 !important;
+}
+
+.callout[data-callout="navrow"] > .callout-content > p { display: none; }
+.callout[data-callout="navrow"] > .callout-content > .callout { margin: 0 !important; }
+
+/* Shared callout card base */
+
+.callout[data-callout="stat"],
+.callout[data-callout="stat-accent"],
+.callout[data-callout="nav"] {
+  border-radius: 14px;
+  border-left: none !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.callout[data-callout="stat"] .callout-fold,
+.callout[data-callout="stat-accent"] .callout-fold,
+.callout[data-callout="nav"] .callout-fold,
+.callout[data-callout="stat"] .callout-icon,
+.callout[data-callout="stat-accent"] .callout-icon,
+.callout[data-callout="nav"] .callout-icon {
+  display: none !important;
+}
+
+/* Stat Card */
+
+.callout[data-callout="stat"] {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  text-align: center;
+  padding: 18px 16px 20px;
+}
+
+.callout[data-callout="stat"] .callout-title-inner {
+  font-size: 0.72em;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+
+.callout[data-callout="stat"] .callout-content {
+  font-size: 3em;
+  font-weight: 700;
+  color: var(--text-normal);
+  line-height: 1.1;
+  padding-top: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.callout[data-callout="stat"] .callout-content p { margin: 0; }
+
+/* Accent Stat Card */
+
+.callout[data-callout="stat-accent"] {
+  background: var(--interactive-accent);
+  border: none;
+  text-align: center;
+  padding: 18px 16px 20px;
+}
+
+.callout[data-callout="stat-accent"] .callout-title-inner {
+  font-size: 0.72em;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+
+.callout[data-callout="stat-accent"] .callout-content {
+  font-size: 3em;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.1;
+  padding-top: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.callout[data-callout="stat-accent"] .callout-content p { margin: 0; }
+
+/* Nav Card */
+
+.callout[data-callout="nav"] {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-top: 3px solid var(--interactive-accent) !important;
+  padding: 14px 16px 16px;
+}
+
+.callout[data-callout="nav"] .callout-title-inner {
+  font-size: 0.72em;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+
+.callout[data-callout="nav"] .callout-content {
+  font-size: 0.88em;
+  line-height: 2;
+  padding-top: 6px;
+}
+
+.callout[data-callout="nav"] .callout-content ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.callout[data-callout="nav"] .callout-content li { padding: 1px 0; }
+
+.callout[data-callout="nav"] .callout-content a {
+  color: var(--text-normal);
+  text-decoration: none;
+  border-radius: 6px;
+  padding: 2px 6px;
+  margin-left: -6px;
+  transition: background 0.15s;
+}
+
+.callout[data-callout="nav"] .callout-content a:hover {
+  background: var(--background-modifier-hover);
+}
+
+/* Data Card - class added to dv.container by each dataviewjs block */
+
+.bento-data-card {
+  background: var(--background-secondary) !important;
+  border: 1px solid var(--background-modifier-border) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  padding: 0 !important;
+  margin: 0 0 16px !important;
+}
+
+.bento-card-title {
+  display: block;
+  background: var(--background-primary);
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding: 11px 16px 10px;
+  font-size: 0.72em;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+
+.bento-data-card table {
+  width: 100%;
+  margin: 0;
+}
+
+.bento-data-card th {
+  font-size: 0.82em;
+  color: var(--text-muted);
+  font-weight: 600;
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding: 6px 12px;
+  text-align: left;
+}
+
+.bento-data-card td {
+  font-size: 0.85em;
+  padding: 5px 12px;
+  border-bottom: 1px solid var(--background-modifier-border-hover);
+}
+
+.bento-data-card tr:last-child td { border-bottom: none; }
+
+/* Concept Word Cloud */
+
+.concept-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  padding: 14px 16px 18px;
+  line-height: 1.9;
+}
+
+.concept-tag {
+  color: var(--interactive-accent);
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.15s, color 0.15s;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.concept-tag:hover {
+  opacity: 1 !important;
+  color: var(--text-accent-hover);
+  text-decoration: underline;
+}
+
+/* Bases Card View — hide tags label, show values only */
+
+.bases-cards-property[data-property="note.tags"] .bases-cards-label {
+  display: none !important;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+  .callout[data-callout="stats"] > .callout-content { grid-template-columns: 1fr 1fr !important; }
+  .callout[data-callout="navrow"] > .callout-content { grid-template-columns: 1fr !important; }
+}
