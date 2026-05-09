@@ -24,7 +24,7 @@ After installing, open its settings and enable both:
 
 ### 2. CSS snippet
 
-1. Copy `wiki-dashboard.css` into your vault's `.obsidian/snippets/` folder (it may already be there).
+1. Copy `wiki-dashboard.css` into your vault's `.obsidian/snippets/` folder (if not present, create the `snippets` folder).
 2. Open **Settings → Appearance → CSS Snippets**.
 3. Click the refresh icon if the snippet doesn't appear, then toggle **wiki-dashboard** on.
 
